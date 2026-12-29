@@ -1,0 +1,23 @@
+{
+  "currency": "EUR",
+  "country": "nl",
+  "searches": [
+    {
+      "id": "seoul-netherlands",
+      "name": "Seoul to Netherlands",
+      "from": "ICN",
+      "to": ["AMS", "BRU", "DUS"],
+      "main": ["AMS"],
+      "depart_from": "2027-02-01",
+      "return_by": "2027-06-10",
+      "days_min": 4,
+      "days_max": 8,
+      "max_stops": 1,
+      "max_hours": 20,
+      "target_price": null
+    }
+  ],
+  "alerts": {
+    "drop_percent": 5
+  }
+}
